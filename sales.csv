@@ -1,0 +1,51 @@
+Product_Name,Category,Quantity_Sold,Unit_Price,Date_of_Sale
+Laptop,Electronics,18,"RM3,500.00",2026-01-01
+Mouse,Accessories,5,RM50.00,2026-01-03
+Keyboard,Accessories,8,RM120.00,2026-01-05
+Monitor,Electronics,30,RM900.00,2026-01-07
+Chair,Furniture,15,RM300.00,2026-01-09
+Desk,Furniture,30,RM500.00,2026-01-11
+Headphones,Electronics,5,RM250.00,2026-01-13
+USB Drive,Accessories,21,RM40.00,2026-01-15
+Webcam,Electronics,12,RM180.00,2026-01-17
+Printer,Electronics,22,RM650.00,2026-01-19
+Laptop,Electronics,10,"RM3,500.00",2026-01-21
+Mouse,Accessories,19,RM50.00,2026-01-23
+Keyboard,Accessories,30,RM120.00,2026-01-25
+Monitor,Electronics,7,RM900.00,2026-01-27
+Chair,Furniture,30,RM300.00,2026-01-29
+Desk,Furniture,23,RM500.00,2026-01-31
+Headphones,Electronics,18,RM250.00,2026-02-02
+USB Drive,Accessories,29,RM40.00,2026-02-04
+Webcam,Electronics,26,RM180.00,2026-02-06
+Printer,Electronics,27,RM650.00,2026-02-08
+Laptop,Electronics,21,"RM3,500.00",2026-02-10
+Mouse,Accessories,18,RM50.00,2026-02-12
+Keyboard,Accessories,22,RM120.00,2026-02-14
+Monitor,Electronics,7,RM900.00,2026-02-16
+Chair,Furniture,12,RM300.00,2026-02-18
+Desk,Furniture,30,RM500.00,2026-02-20
+Headphones,Electronics,26,RM250.00,2026-02-22
+USB Drive,Accessories,10,RM40.00,2026-02-24
+Webcam,Electronics,12,RM180.00,2026-02-26
+Printer,Electronics,27,RM650.00,2026-02-28
+Laptop,Electronics,15,"RM3,500.00",2026-03-02
+Mouse,Accessories,25,RM50.00,2026-03-04
+Keyboard,Accessories,21,RM120.00,2026-03-06
+Monitor,Electronics,10,RM900.00,2026-03-08
+Chair,Furniture,14,RM300.00,2026-03-10
+Desk,Furniture,7,RM500.00,2026-03-12
+Headphones,Electronics,26,RM250.00,2026-03-14
+USB Drive,Accessories,2,RM40.00,2026-03-16
+Webcam,Electronics,2,RM180.00,2026-03-18
+Printer,Electronics,17,RM650.00,2026-03-20
+Laptop,Electronics,18,"RM3,500.00",2026-03-22
+Mouse,Accessories,30,RM50.00,2026-03-24
+Keyboard,Accessories,27,RM120.00,2026-03-26
+Monitor,Electronics,26,RM900.00,2026-03-28
+Chair,Furniture,8,RM300.00,2026-03-30
+Desk,Furniture,21,RM500.00,2026-04-01
+Headphones,Electronics,20,RM250.00,2026-04-03
+USB Drive,Accessories,25,RM40.00,2026-04-05
+Webcam,Electronics,20,RM180.00,2026-04-07
+Printer,Electronics,12,RM650.00,2026-04-09
